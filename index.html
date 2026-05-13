@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impactum — Imagem que impacta. Marca que vende.</title>
+  <meta name="description" content="Produção audiovisual de impacto para empresas, marcas e experts. Belo Horizonte, Contagem, Nova Lima, Betim e região metropolitana.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="neon neon--top" aria-hidden="true"></div>
+  <div class="neon neon--bottom" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#" aria-label="Impactum">
+      <span class="brand__name">impa<strong>ctum</strong></span>
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3.5"/>
+        <circle cx="16" cy="16" r="4.5" fill="currentColor"/>
+      </svg>
+    </a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#manifesto">Manifesto</a>
+      <a href="#serviços">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#contato" data-orcamento>Contato</a>
+    </nav>
+    <div class="nav__right">
+      <button class="nav__cta" type="button" data-orcamento>
+        <span>Orçamento</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="nav__burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Menu mobile">
+      <a href="#manifesto" class="mobile-menu__link">Manifesto</a>
+      <a href="#problema" class="mobile-menu__link">Problema</a>
+      <a href="#serviços" class="mobile-menu__link">Serviços</a>
+      <a href="#processo" class="mobile-menu__link">Processo</a>
+      <a href="#regional" class="mobile-menu__link">Onde atendemos</a>
+      <a href="#faq" class="mobile-menu__link">FAQ</a>
+      <button class="btn btn--primary mobile-menu__cta" type="button" data-orcamento>
+        <span>Pedir orçamento</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero__mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="9"/>
+        <circle cx="50" cy="50" r="16" fill="currentColor"/>
+      </svg>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__kicker">
+            <span class="hero__kicker-line"></span>
+            Produtora audiovisual · Belo Horizonte / RMBH
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            Imagem que impacta.<br>
+            <em>Marca que vende.</em>
+          </h1>
+          <p class="hero__sub">
+            Produção audiovisual para <mark>empresas, marcas e experts</mark> que entenderam que <mark>imagem amadora custa mais caro</mark> do que <mark>produção profissional</mark>. Atendimento direto em <mark>Belo Horizonte, Contagem, Nova Lima, Betim</mark> e toda Região Metropolitana.
+          </p>
+          <div class="hero__cta">
+            <button class="btn btn--primary" type="button" data-orcamento>
+              <span>Pedir orçamento</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a class="btn btn--ghost" href="#portfolio">Ver portfólio</a>
+          </div>
+        </div>
+
+        <aside class="hero__meta" aria-label="Indicadores">
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">120<sup>+</sup></span>
+            <span class="hero__meta-lbl">Vídeos entregues</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">40<sup>+</sup></span>
+            <span class="hero__meta-lbl">Marcas em BH e RMBH</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">10<span class="hero__meta-unit">dias</span></span>
+            <span class="hero__meta-lbl">Prazo médio de entrega</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="manifesto__inner">
+        <p class="manifesto__label">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="manifesto__mark">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="12" cy="12" r="3.5" fill="currentColor"/>
+          </svg>
+          manifesto impactum
+        </p>
+
+        <div class="manifesto__grid">
+          <h2 class="manifesto__statement" id="manifesto-title">
+            Viemos para <strong>evocar</strong>.<br>
+            Deixamos <strong>marcas</strong>.<br>
+            Não criamos <em>vídeos</em>,<br>
+            criamos <span class="manifesto__final">impacto</span>.
+          </h2>
+
+          <div class="manifesto__body">
+            <p>Na era da informação, somos bombardeados por conteúdo efêmero. Um vídeo precisa ir além da estética.</p>
+            <p class="manifesto__quote"><em>Ele precisa tocar, transformar e permanecer.</em></p>
+            <p>A Impactum produz audiovisual para empresas, marcas e experts que precisam aparecer no mesmo nível em que entregam.</p>
+            <a class="manifesto__link" href="#serviços">
+              <span>Conhecer o que produzimos</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 3: PROBLEMA ============ -->
+    <section class="problema" id="problema" aria-labelledby="problema-title">
+      <div class="problema__inner">
+        <aside class="problema__sticky">
+          <p class="eyebrow">01 / O custo invisível</p>
+          <h2 class="problema__title" id="problema-title">
+            O preço de uma imagem amadora não está na <em>nota fiscal.</em>
+          </h2>
+          <p class="problema__lead">Está nas oportunidades que passam, em silêncio:</p>
+          <div class="problema__progress" aria-hidden="true">
+            <div class="problema__progress-fill"></div>
+          </div>
+        </aside>
+
+        <ol class="problema__list">
+          <li class="dor" data-reveal>
+            <span class="dor__num">01</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text"><strong>Imóvel de alto padrão parado</strong> no anúncio porque o vídeo não transmite o valor real do espaço.</p>
+          </li>
+          <li class="dor" data-reveal>
+            <span class="dor__num">02</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text">Pitch comercial perdido porque o <strong>vídeo institucional fez o cliente duvidar</strong> do tamanho da operação.</p>
+          </li>
+          <li class="problema__quote" data-reveal>
+            <p>"A diferença está no primeiro segundo."</p>
+          </li>
+          <li class="dor" data-reveal>
+            <span class="dor__num">03</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text">Tráfego pago caro porque o <strong>criativo não segura o dedo</strong> nos 3 primeiros segundos.</p>
+          </li>
+          <li class="dor" data-reveal>
+            <span class="dor__num">04</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text">Lançamento de infoproduto travado porque a <strong>VSL parece amadora</strong> ao lado do concorrente.</p>
+          </li>
+          <li class="dor" data-reveal>
+            <span class="dor__num">05</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text"><strong>Expert com conteúdo melhor sendo passado para trás</strong> por quem grava melhor.</p>
+          </li>
+          <li class="dor" data-reveal>
+            <span class="dor__num">06</span>
+            <svg class="dor__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+            <p class="dor__text">Marca menor que a sua aparecendo maior — só porque <strong>investiu na câmera certa.</strong></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 4: SOLUÇÃO ============ -->
+    <section class="solucao" id="solucao" aria-labelledby="solucao-title">
+      <div class="solucao__inner">
+        <div class="solucao__left">
+          <p class="eyebrow">02 / O método</p>
+          <h2 class="solucao__title" id="solucao-title">
+            Vídeo profissional feito para um <em>objetivo claro.</em>
+          </h2>
+          <p class="solucao__body">
+            Cada projeto começa com uma pergunta: <strong>o que esse vídeo precisa fazer acontecer?</strong> Reunião comercial fechada, imóvel visitado, criativo com retenção, autoridade construída. A partir daí, montamos o roteiro, o conceito visual e a captação.
+          </p>
+        </div>
+
+        <div class="solucao__right" data-tilt-container>
+          <svg class="solucao__deco" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="0.6"/>
+            <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="0.6"/>
+          </svg>
+
+          <ol class="pilares">
+            <li class="pilar" data-reveal>
+              <span class="pilar__num">01</span>
+              <div>
+                <h3 class="pilar__title">Estética cinematográfica</h3>
+                <p class="pilar__body">Câmera profissional, iluminação, color grading e som limpo. A imagem comunica seriedade antes da primeira fala.</p>
+              </div>
+            </li>
+            <li class="pilar" data-reveal>
+              <span class="pilar__num">02</span>
+              <div>
+                <h3 class="pilar__title">Estratégia antes da câmera</h3>
+                <p class="pilar__body">Briefing, roteiro e referência visual aprovados por você antes de qualquer gravação.</p>
+              </div>
+            </li>
+            <li class="pilar" data-reveal>
+              <span class="pilar__num">03</span>
+              <div>
+                <h3 class="pilar__title">Direção autoral</h3>
+                <p class="pilar__body">Conceito construído para a sua marca. Sem template, sem cópia do concorrente.</p>
+              </div>
+            </li>
+            <li class="pilar" data-reveal>
+              <span class="pilar__num">04</span>
+              <div>
+                <h3 class="pilar__title">Prazo cumprido</h3>
+                <p class="pilar__body">O cronograma combinado em contrato é o que entra no seu calendário. Sem desculpa, sem atraso.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 5: SERVIÇOS (BENTO) ============ -->
+    <section class="servicos" id="serviços" aria-labelledby="servicos-title">
+      <header class="servicos__head">
+        <p class="eyebrow">03 / Serviços</p>
+        <h2 class="servicos__title" id="servicos-title">O que a Impactum produz.</h2>
+        <p class="servicos__sub"><em>Quatro frentes de produção audiovisual. Um padrão de execução.</em></p>
+      </header>
+
+      <div class="bento">
+        <article class="bento__cell bento__cell--a" data-reveal>
+          <svg class="bento__deco" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="0.5"/><circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="0.5"/></svg>
+          <div class="bento__top">
+            <p class="bento__category">01 <span>⊙</span> Institucional</p>
+            <p class="bento__tagline">Empresas e corporativo</p>
+          </div>
+          <h3 class="bento__headline">Sua marca no nível em que ela já <em>opera.</em></h3>
+          <ul class="bento__bullets">
+            <li>Manifesto e vídeo de apresentação da empresa</li>
+            <li>Cases, depoimentos e provas de autoridade</li>
+            <li>Cobertura cinematográfica de eventos corporativos</li>
+            <li>Treinamentos, onboarding e comunicação interna premium</li>
+          </ul>
+          <span class="bento__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </article>
+
+        <article class="bento__cell bento__cell--b" data-reveal>
+          <svg class="bento__deco" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="0.5"/><circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="0.5"/></svg>
+          <div class="bento__top">
+            <p class="bento__category">02 <span>⊙</span> Imobiliário</p>
+            <p class="bento__tagline">Imóveis de alto padrão</p>
+          </div>
+          <h3 class="bento__headline">Cada metro quadrado em outra <em>dimensão.</em></h3>
+          <ul class="bento__bullets">
+            <li>Tour cinematográfico de imóveis de alto padrão</li>
+            <li>Vídeo de lançamento de empreendimento</li>
+            <li>Vídeo de produto premium para e-commerce e catálogo</li>
+            <li>Captação com gimbal e movimentação cinematográfica</li>
+          </ul>
+          <span class="bento__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </article>
+
+        <article class="bento__cell bento__cell--c" data-reveal>
+          <svg class="bento__deco" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="0.5"/><circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="0.5"/></svg>
+          <div class="bento__top">
+            <p class="bento__category">03 <span>⊙</span> Social &amp; Tráfego</p>
+            <p class="bento__tagline">Performance e conteúdo recorrente</p>
+          </div>
+          <h3 class="bento__headline">Criativo que para o dedo no <em>primeiro segundo.</em></h3>
+          <ul class="bento__bullets">
+            <li>Criativos performáticos para Meta, TikTok e Google Ads</li>
+            <li>Reels e Shorts no padrão visual da marca</li>
+            <li>Pacotes mensais de conteúdo recorrente</li>
+            <li>UGC profissional e criativos direct-response</li>
+          </ul>
+          <span class="bento__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </article>
+
+        <article class="bento__cell bento__cell--d" data-reveal>
+          <svg class="bento__deco" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="0.5"/><circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="0.5"/></svg>
+          <div class="bento__top">
+            <p class="bento__category">04 <span>⊙</span> Creators &amp; Experts</p>
+            <p class="bento__tagline">Infoprodutos e autoridade pessoal</p>
+          </div>
+          <h3 class="bento__headline">Sua expertise na frequência que <em>ela merece.</em></h3>
+          <ul class="bento__bullets">
+            <li>Produção de VSL para lançamentos e perpétuos</li>
+            <li>Vídeo-aulas e gravação de curso em estúdio ou locação</li>
+            <li>Personal branding em vídeo para autoridade no Instagram e YouTube</li>
+            <li>Captação de evento próprio (workshop, mentoria, live)</li>
+            <li>Pacote "Day of Content": diária com dezenas de cortes prontos</li>
+          </ul>
+          <span class="bento__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 6: COMO FUNCIONA ============ -->
+    <section class="processo" id="processo" aria-labelledby="processo-title">
+      <header class="processo__head">
+        <p class="eyebrow">04 / Como trabalhamos</p>
+        <h2 class="processo__title" id="processo-title">
+          Do briefing ao impacto, em <em>quatro movimentos.</em>
+        </h2>
+      </header>
+
+      <div class="processo__grid">
+        <aside class="processo__sticky" aria-hidden="true">
+          <p class="processo__sticky-label">Movimento</p>
+          <div class="processo__sticky-counter">
+            <span class="processo__sticky-num" data-step-num>01</span>
+          </div>
+          <p class="processo__sticky-name" data-step-name>Imersão estratégica</p>
+          <div class="processo__sticky-bar"><div class="processo__sticky-fill"></div></div>
+        </aside>
+
+        <ol class="passos">
+          <li class="passo" data-step="01" data-reveal>
+            <span class="passo__num">01</span>
+            <div class="passo__content">
+              <h3 class="passo__title">Imersão estratégica</h3>
+              <p class="passo__body">Sessão de descoberta de 30 minutos para entender marca, público e o efeito que o vídeo precisa provocar. Sai com conceito alinhado — e sem custo.</p>
+              <p class="passo__micro">30 minutos · gratuito · sem compromisso</p>
+            </div>
+          </li>
+          <li class="passo" data-step="02" data-reveal>
+            <span class="passo__num">02</span>
+            <div class="passo__content">
+              <h3 class="passo__title">Pré-produção e direção</h3>
+              <p class="passo__body">Roteiro, conceito visual, paleta, storyboard e cronograma aprovados por você antes de qualquer câmera ligar.</p>
+              <p class="passo__micro">Aprovação em até 5 dias úteis</p>
+            </div>
+          </li>
+          <li class="passo" data-step="03" data-reveal>
+            <span class="passo__num">03</span>
+            <div class="passo__content">
+              <h3 class="passo__title">Captação cinema</h3>
+              <p class="passo__body">Equipe completa, equipamento profissional e direção em campo. Em qualquer ponto de Belo Horizonte e Região Metropolitana.</p>
+              <p class="passo__micro">Diárias agendadas conforme cronograma</p>
+            </div>
+          </li>
+          <li class="passo" data-step="04" data-reveal>
+            <span class="passo__num">04</span>
+            <div class="passo__content">
+              <h3 class="passo__title">Pós-produção e entrega</h3>
+              <p class="passo__body">Edição, color grading, sound design, trilha e legenda. Duas rodadas de ajuste inclusas. Entrega em até 10 dias úteis, prontos para publicar em qualquer formato.</p>
+              <p class="passo__micro">10 dias úteis · versões 16:9 e 9:16 inclusas</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 7: ATENDIMENTO REGIONAL ============ -->
+    <section class="regional" id="regional" aria-labelledby="regional-title">
+      <span class="regional__watermark" aria-hidden="true">MINAS GERAIS</span>
+
+      <header class="regional__head">
+        <p class="eyebrow">05 / Onde atendemos</p>
+        <h2 class="regional__title" id="regional-title">
+          Atendimento direto em <em>Belo Horizonte</em> e <em>Região Metropolitana.</em>
+        </h2>
+        <p class="regional__sub"><em>Operação local. Resposta rápida. Equipe no seu endereço.</em></p>
+      </header>
+
+      <div class="cidades">
+        <span class="cidade cidade--xl" data-reveal>
+          <svg class="cidade__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+          Belo Horizonte
+        </span>
+        <span class="cidade cidade--xl" data-reveal>
+          <svg class="cidade__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+          Contagem
+        </span>
+        <span class="cidade cidade--xl" data-reveal>
+          <svg class="cidade__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+          Nova Lima
+        </span>
+        <span class="cidade cidade--xl" data-reveal>
+          <svg class="cidade__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+          Betim
+        </span>
+        <span class="cidade cidade--md" data-reveal>Sabará</span>
+        <span class="cidade cidade--md" data-reveal>Santa Luzia</span>
+        <span class="cidade cidade--md" data-reveal>Lagoa Santa</span>
+        <span class="cidade cidade--sm" data-reveal>Vespasiano</span>
+        <span class="cidade cidade--sm" data-reveal>Ribeirão das Neves</span>
+        <span class="cidade cidade--sm" data-reveal>Ibirité</span>
+        <span class="cidade cidade--sm" data-reveal>Brumadinho</span>
+        <span class="cidade cidade--sm" data-reveal>Caeté</span>
+      </div>
+      <p class="regional__footer">Outras cidades de Minas Gerais: orçamento sob consulta.</p>
+    </section>
+
+    <!-- ============ SEÇÃO 8: PROVA SOCIAL ============ -->
+    <section class="prova" id="prova" aria-labelledby="prova-title">
+      <header class="prova__head">
+        <p class="eyebrow">06 / Prova social</p>
+        <h2 class="prova__title" id="prova-title">Quem já produziu com a Impactum.</h2>
+      </header>
+
+      <div class="prova__grid">
+        <div class="prova__depoimentos">
+          <figure class="depoimento" data-reveal>
+            <span class="depoimento__aspas" aria-hidden="true">"</span>
+            <blockquote class="depoimento__texto">
+              Antes da Impactum, nosso vídeo institucional era um PDF falando. Hoje ele abre toda reunião comercial e o cliente entra na conversa já convencido de que estamos no nível dele.
+            </blockquote>
+            <figcaption class="depoimento__autor">— Diretor de Marketing, B2B</figcaption>
+          </figure>
+
+          <figure class="depoimento" data-reveal>
+            <span class="depoimento__aspas" aria-hidden="true">"</span>
+            <blockquote class="depoimento__texto">
+              Imóvel parado há cinco meses. Refilmamos com a Impactum. Vendeu em três semanas. O comprador assistiu ao vídeo três vezes antes de marcar a visita.
+            </blockquote>
+            <figcaption class="depoimento__autor">— Imobiliária em Nova Lima</figcaption>
+          </figure>
+
+          <figure class="depoimento" data-reveal>
+            <span class="depoimento__aspas" aria-hidden="true">"</span>
+            <blockquote class="depoimento__texto">
+              Troquei criativo de celular por criativo da Impactum. CPL caiu 38% na primeira semana. A diferença está no primeiro segundo — quem não para de rolar, não converte.
+            </blockquote>
+            <figcaption class="depoimento__autor">— Gestor de Tráfego Pago</figcaption>
+          </figure>
+
+          <figure class="depoimento" data-reveal>
+            <span class="depoimento__aspas" aria-hidden="true">"</span>
+            <blockquote class="depoimento__texto">
+              Lançamento anterior: VSL gravada em casa, faturamento ok. Lançamento com a Impactum: mesma oferta, mesmo tráfego, faturamento dobrou. A audiência não comprou só o método — comprou a confiança que a imagem entregou.
+            </blockquote>
+            <figcaption class="depoimento__autor">— Expert / Infoprodutora</figcaption>
+          </figure>
+        </div>
+
+        <aside class="prova__numeros">
+          <p class="prova__numeros-label">Em números</p>
+          <div class="num" data-reveal>
+            <span class="num__valor"><span class="num__plus">+</span><span class="num__counter" data-counter="120">0</span></span>
+            <span class="num__desc">vídeos entregues nos últimos 24 meses</span>
+          </div>
+          <div class="num" data-reveal>
+            <span class="num__valor"><span class="num__plus">+</span><span class="num__counter" data-counter="40">0</span></span>
+            <span class="num__desc">marcas em BH e Região Metropolitana</span>
+          </div>
+          <div class="num" data-reveal>
+            <span class="num__valor"><span class="num__counter" data-counter="9.7" data-decimal>0</span></span>
+            <span class="num__desc">de NPS médio pós-entrega</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 9: OBJEÇÕES ============ -->
+    <section class="objecoes" id="objecoes" aria-labelledby="objecoes-title">
+      <header class="objecoes__head">
+        <p class="eyebrow">07 / Por que contratar</p>
+        <h2 class="objecoes__title" id="objecoes-title">Por que contratar a Impactum.</h2>
+        <p class="objecoes__sub"><em>Quatro motivos práticos para tirar a câmera da mão de quem ainda usa celular.</em></p>
+      </header>
+
+      <div class="cards" data-tilt-container>
+        <article class="card" data-reveal>
+          <span class="card__num">01</span>
+          <h3 class="card__title">Direção autoral</h3>
+          <p class="card__body">Seu vídeo não vai parecer com o do concorrente. Cada projeto é conceito novo, não preset reciclado.</p>
+          <svg class="card__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">02</span>
+          <h3 class="card__title">Equipamento cinema, não improviso</h3>
+          <p class="card__body">Câmeras profissionais, ópticas dedicadas, áudio lapela e boom, gimbal e iluminação completa.</p>
+          <svg class="card__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">03</span>
+          <h3 class="card__title">Operação local de verdade</h3>
+          <p class="card__body">Atendimento presencial em toda RMBH. Reunião de briefing em até 48 horas. Resposta no WhatsApp no mesmo dia útil.</p>
+          <svg class="card__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">04</span>
+          <h3 class="card__title">Compromisso com prazo</h3>
+          <p class="card__body">O que combinamos no contrato é o que entra no seu calendário. Sem desculpa, sem atraso.</p>
+          <svg class="card__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 10: FAQ ============ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <header class="faq__head">
+        <p class="eyebrow">08 / Perguntas frequentes</p>
+        <h2 class="faq__title" id="faq-title">FAQ</h2>
+        <p class="faq__sub"><em>As respostas para as perguntas que chegam pelo WhatsApp toda semana.</em></p>
+      </header>
+
+      <ul class="faq__list">
+        <li class="faq__item is-open">
+          <button class="faq__q" type="button" aria-expanded="true">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q1</span>
+            <span class="faq__q-text">Quanto custa um projeto com a Impactum?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>Depende do escopo — duração, diárias, complexidade de pós-produção. No briefing estratégico (gratuito) fechamos escopo e investimento antes de qualquer compromisso. Trabalhamos com projetos pontuais e contratos recorrentes para social media.</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q2</span>
+            <span class="faq__q-text">Em quanto tempo recebo a entrega final?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>Até 10 dias úteis após a captação. Em projetos urgentes, oferecemos entrega expressa em 5 dias úteis.</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q3</span>
+            <span class="faq__q-text">Vocês atendem fora de Belo Horizonte?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>Sim. Toda a Região Metropolitana entra sem custo adicional de deslocamento. Demais cidades de Minas: orçamento personalizado.</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q4</span>
+            <span class="faq__q-text">Quantas alterações estão inclusas?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>Duas rodadas de ajustes em todos os pacotes. Raramente são necessárias mais — porque o roteiro é alinhado antes da captação.</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q5</span>
+            <span class="faq__q-text">A entrega serve para Reels, Shorts e TikTok?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>Sim. Toda entrega inclui versão horizontal (16:9) e vertical (9:16) sem custo adicional, prontas para publicar.</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">
+            <span class="faq__q-bar" aria-hidden="true"></span>
+            <span class="faq__q-num">Q6</span>
+            <span class="faq__q-text">Como funciona o pagamento?</span>
+            <span class="faq__q-toggle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq__a">
+            <p>50% no fechamento do contrato e 50% na entrega. Para pacotes mensais de social media, valor único recorrente.</p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="faq__cta">
+        <em>Ainda com dúvida?</em>
+        <button class="faq__cta-link" type="button" data-orcamento>
+          Manda no WhatsApp
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </p>
+    </section>
+
+    <!-- ============ SEÇÃO 11: CTA FINAL ============ -->
+    <section class="cta-final" id="contato" aria-labelledby="cta-title">
+      <svg class="cta-final__mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="9"/>
+        <circle cx="50" cy="50" r="16" fill="currentColor"/>
+      </svg>
+
+      <div class="cta-final__inner">
+        <p class="eyebrow">09 / Próximo passo</p>
+        <h2 class="cta-final__title" id="cta-title">
+          Vamos conversar sobre<br>
+          <em>o seu projeto.</em>
+        </h2>
+        <p class="cta-final__sub">
+          30 minutos de briefing. Você sai da conversa com <strong>conceito, prazo e orçamento.</strong> Sem compromisso.
+        </p>
+
+        <div class="cta-final__box">
+          <div class="cta-final__actions">
+            <button class="btn btn--primary" type="button" data-orcamento>
+              <span>Pedir orçamento</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="btn btn--ghost" type="button" data-orcamento>Falar no WhatsApp</button>
+          </div>
+          <p class="cta-final__box-foot">
+            Atendimento direto · BH e RMBH · WhatsApp · E-mail · Instagram
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <p class="footer__tagline">
+        <em>Impactum — produção audiovisual de impacto para marcas que vivem de imagem.</em>
+      </p>
+
+      <div class="footer__logo" aria-label="Impactum">
+        <span class="footer__logo-text">impa<strong>ctum</strong></span>
+        <svg class="footer__logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3.5"/>
+          <circle cx="16" cy="16" r="4.5" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <p class="footer__regions">
+        BH · Contagem · Nova Lima · Betim · Sabará · Santa Luzia · Lagoa Santa · RMBH
+      </p>
+
+      <div class="footer__contatos">
+        <div class="footer__contato">
+          <span class="footer__contato-label">WhatsApp</span>
+          <a class="footer__contato-val" href="https://wa.me/553195921542" target="_blank" rel="noopener">(31) 9592-1542</a>
+        </div>
+        <div class="footer__contato">
+          <span class="footer__contato-label">E-mail</span>
+          <a class="footer__contato-val" href="mailto:contato@impactum.tv">contato@impactum.tv</a>
+        </div>
+        <div class="footer__contato">
+          <span class="footer__contato-label">Instagram</span>
+          <a class="footer__contato-val" href="https://instagram.com/impactum" target="_blank" rel="noopener">@impactum</a>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <span>© 2026 Impactum. Todos os direitos reservados.</span>
+        <span>Belo Horizonte, MG · Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Popup de orçamento -->
+  <dialog class="modal" id="modal-orcamento" aria-labelledby="modal-title">
+    <button class="modal__close" type="button" aria-label="Fechar" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal__panel">
+      <div class="modal__head">
+        <svg class="modal__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3.5"/>
+          <circle cx="16" cy="16" r="4.5" fill="currentColor"/>
+        </svg>
+        <p class="modal__kicker">Briefing gratuito · 30 minutos</p>
+        <h2 class="modal__title" id="modal-title">
+          Vamos conversar sobre <em>o seu projeto.</em>
+        </h2>
+        <p class="modal__sub">
+          Deixe seu nome e telefone. Continuamos no WhatsApp.
+        </p>
+      </div>
+      <form class="modal__form" id="form-orcamento" novalidate>
+        <label class="field">
+          <span class="field__label">Seu nome</span>
+          <input class="field__input" type="text" name="nome" id="form-nome" required autocomplete="name" placeholder="Como devo te chamar?">
+        </label>
+        <label class="field">
+          <span class="field__label">Telefone / WhatsApp</span>
+          <input class="field__input" type="tel" name="telefone" id="form-telefone" required autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000">
+        </label>
+        <button class="btn btn--primary modal__submit" type="submit">
+          <span>Continuar no WhatsApp</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="modal__legal">Ao enviar, você concorda em ser contatado pela Impactum no WhatsApp informado.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <script>
+    // Mouse spotlight — luz tubular que segue o cursor
+    const spot = document.querySelector('.spotlight');
+    let rafId;
+    window.addEventListener('pointermove', (e) => {
+      if (rafId) return;
+      rafId = requestAnimationFrame(() => {
+        spot.style.setProperty('--x', e.clientX + 'px');
+        spot.style.setProperty('--y', e.clientY + 'px');
+        rafId = null;
+      });
+    });
+
+    // Magnetic CTA — leve atração nos botões primários
+    document.querySelectorAll('.btn--primary, .nav__cta').forEach(btn => {
+      btn.addEventListener('pointermove', (e) => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width / 2) * 0.15;
+        const y = (e.clientY - r.top - r.height / 2) * 0.15;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener('pointerleave', () => {
+        btn.style.transform = '';
+      });
+    });
+
+    // Popup de orçamento — todos os CTAs marcados com data-orcamento
+    const modal = document.getElementById('modal-orcamento');
+    const form = document.getElementById('form-orcamento');
+    const WHATSAPP_NUMBER = '553195921542'; // +55 31 9592-1542
+
+    document.querySelectorAll('[data-orcamento]').forEach(trigger => {
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (typeof modal.showModal === 'function') {
+          modal.showModal();
+        } else {
+          modal.setAttribute('open', '');
+        }
+        setTimeout(() => document.getElementById('form-nome').focus(), 200);
+      });
+    });
+
+    // Fechar ao clicar no X ou no backdrop
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal || e.target.closest('[data-close]')) {
+        modal.close();
+      }
+    });
+
+    // Submit → redireciona pro WhatsApp
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nome = document.getElementById('form-nome').value.trim();
+      const telefone = document.getElementById('form-telefone').value.trim();
+      if (!nome || !telefone) return;
+      const msg = `Olá, Impactum! Meu nome é ${nome} (${telefone}). Quero um orçamento para um projeto de vídeo.`;
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener');
+      modal.close();
+      form.reset();
+    });
+
+    // ============ Reveal on Scroll ============
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+
+    // Stagger das dores (problema) e pilares (solução) — atribui transition-delay incremental
+    document.querySelectorAll('.dor[data-reveal]').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 80}ms`;
+    });
+    document.querySelectorAll('.pilar[data-reveal]').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 100}ms`;
+    });
+    document.querySelectorAll('.bento__cell[data-reveal]').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 150}ms`;
+    });
+    document.querySelectorAll('.cidade[data-reveal]').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 40}ms`;
+    });
+    document.querySelectorAll('.cards .card[data-reveal]').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 120}ms`;
+    });
+
+    // ============ Active states no scroll (Problema + Processo) ============
+    const activeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        entry.target.classList.toggle('is-active', entry.isIntersecting);
+      });
+    }, { rootMargin: '-40% 0px -40% 0px', threshold: 0 });
+    document.querySelectorAll('.dor, .passo').forEach(el => activeObserver.observe(el));
+
+    // ============ Sticky counter do Processo ============
+    const stickyNum = document.querySelector('[data-step-num]');
+    const stickyName = document.querySelector('[data-step-name]');
+    const stickyFill = document.querySelector('.processo__sticky-fill');
+    const passosArr = Array.from(document.querySelectorAll('.passo'));
+    const passoNames = {
+      '01': 'Imersão estratégica',
+      '02': 'Pré-produção e direção',
+      '03': 'Captação cinema',
+      '04': 'Pós-produção e entrega',
+    };
+    let currentStep = '01';
+    const stepObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const step = entry.target.dataset.step;
+          if (step !== currentStep && stickyNum) {
+            stickyNum.style.opacity = '0';
+            stickyNum.style.transform = 'translateY(-20px)';
+            stickyName.style.opacity = '0';
+            setTimeout(() => {
+              stickyNum.textContent = step;
+              stickyName.textContent = passoNames[step];
+              stickyNum.style.transform = 'translateY(20px)';
+              requestAnimationFrame(() => {
+                stickyNum.style.opacity = '1';
+                stickyNum.style.transform = 'translateY(0)';
+                stickyName.style.opacity = '1';
+              });
+            }, 250);
+            currentStep = step;
+          }
+          if (stickyFill) {
+            const total = passosArr.length;
+            const idx = passosArr.indexOf(entry.target) + 1;
+            stickyFill.style.height = `${(idx / total) * 100}%`;
+          }
+        }
+      });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    passosArr.forEach(el => stepObserver.observe(el));
+
+    // ============ Problema progress bar ============
+    const problemaFill = document.querySelector('.problema__progress-fill');
+    const dores = Array.from(document.querySelectorAll('.dor'));
+    if (problemaFill && dores.length) {
+      const dorObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const idx = dores.indexOf(entry.target) + 1;
+            problemaFill.style.height = `${(idx / dores.length) * 100}%`;
+          }
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      dores.forEach(el => dorObs.observe(el));
+    }
+
+    // ============ Counter animations ============
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseFloat(el.dataset.counter);
+        const isDecimal = el.hasAttribute('data-decimal');
+        const duration = 1800;
+        const start = performance.now();
+        function tick(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3); // ease-out cubic
+          const value = target * eased;
+          el.textContent = isDecimal ? value.toFixed(1).replace('.', ',') : Math.floor(value);
+          if (t < 1) requestAnimationFrame(tick);
+          else el.textContent = isDecimal ? target.toString().replace('.', ',') : target;
+        }
+        requestAnimationFrame(tick);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-counter]').forEach(el => counterObserver.observe(el));
+
+    // ============ FAQ accordion ============
+    document.querySelectorAll('.faq__q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq__item');
+        const isOpen = item.classList.contains('is-open');
+        document.querySelectorAll('.faq__item.is-open').forEach(i => {
+          i.classList.remove('is-open');
+          i.querySelector('.faq__q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('is-open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ============ Mouse Tilt 3D ============
+    document.querySelectorAll('[data-tilt-container]').forEach(container => {
+      const targets = container.matches('.cards') ? container.querySelectorAll('.card') : [container];
+      container.addEventListener('pointermove', (e) => {
+        const r = container.getBoundingClientRect();
+        const mx = (e.clientX - r.left) / r.width - 0.5;
+        const my = (e.clientY - r.top) / r.height - 0.5;
+        targets.forEach(t => {
+          t.style.setProperty('--tilt-x', `${my * -6}deg`);
+          t.style.setProperty('--tilt-y', `${mx * 6}deg`);
+          if (!t.classList.contains('card')) {
+            t.style.transform = `rotateX(${my * -3}deg) rotateY(${mx * 3}deg)`;
+          }
+        });
+      });
+      container.addEventListener('pointerleave', () => {
+        targets.forEach(t => {
+          t.style.setProperty('--tilt-x', '0deg');
+          t.style.setProperty('--tilt-y', '0deg');
+          if (!t.classList.contains('card')) t.style.transform = '';
+        });
+      });
+    });
+
+    // ============ Header scroll state ============
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('is-scrolled', window.scrollY > 80);
+    }, { passive: true });
+
+    // ============ Mobile menu (hamburger + drawer) ============
+    const burger = document.querySelector('.nav__burger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    function setMenu(open) {
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      mobileMenu.classList.toggle('is-open', open);
+      document.body.classList.toggle('menu-open', open);
+    }
+    burger.addEventListener('click', () => {
+      setMenu(!mobileMenu.classList.contains('is-open'));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => setMenu(false));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('is-open')) setMenu(false);
+    });
+  </script>
+</body>
+</html>
